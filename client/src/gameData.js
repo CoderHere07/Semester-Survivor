@@ -1,12 +1,12 @@
 export const STAGES = [
-    { id: 1, name: "Semester 1", teacher: "Arslan Tariq Andar Ki Baat: (Mute Button Ki Talaash)", avatar: "👨‍🏫", difficulty: 0.8 },
-    { id: 2, name: "Semester 2", teacher: "Fazain ul Mustafa Andar_Ki_Baat:(Mood_Ka_Koi_Bharosa_Nahi)", avatar: "👩‍🏫", difficulty: 1.0 },
-    { id: 3, name: "Semester 3", teacher: "Ahtar Ikhlaq Andar_Ki_Baat:(Code_Hard_Niyyat_Soft)", avatar: "👨‍🔬", difficulty: 1.2 },
-    { id: 4, name: "Semester 4", teacher: "Ammar Nasir Andar_Ki_Baat:(Lab_Ka_Romeo)", avatar: "👩‍🔬", difficulty: 1.0 },
-    { id: 5, name: "Semester 5", teacher: "Faheem Andar_Ki_Baat:(Attention_Ka_Zaalim)", avatar: "🧐", difficulty: 1.0 },
-    { id: 6, name: "Semester 6", teacher: "Kainat Andar_Ki_Baat:(Anti_Shadi_Commander)", avatar: "👴", difficulty: 1.0 },
-    { id: 7, name: "Semester 7", teacher: "Iqra Tariq Andar_Ki_Baat:(Meri_Marzi)", avatar: "😈", difficulty: 1.0 },
-    { id: 8, name: "Semester 8", teacher: "Aneeka Shayan Andar_Ki_Baat:(Kuch ni bola ga)", avatar: "☠️", difficulty: 1.0 },
+    { id: 1, name: "Semester 1", teacher: "Arslan Tariq Andar Ki Baat: (Mute Button Ki Talaash)", difficulty: 0.8 },
+    { id: 2, name: "Semester 2", teacher: "Fazain ul Mustafa Andar_Ki_Baat:(Mood_Ka_Koi_Bharosa_Nahi)", difficulty: 1.0 },
+    { id: 3, name: "Semester 3", teacher: "Ahtar Ikhlaq Andar_Ki_Baat:(Code_Hard_Niyyat_Soft)", difficulty: 1.2 },
+    { id: 4, name: "Semester 4", teacher: "Ammar Nasir Andar_Ki_Baat:(Lab_Ka_Romeo)", difficulty: 1.3 },
+    { id: 5, name: "Semester 5", teacher: "Faheem Andar_Ki_Baat:(Attention_Ka_Zaalim)", difficulty: 1.4 },
+    { id: 6, name: "Semester 6", teacher: "Kainat Andar_Ki_Baat:(Anti_Shadi_Commander)", difficulty: 1.5 },
+    { id: 7, name: "Semester 7", teacher: "Iqra Tariq Andar_Ki_Baat:(Meri_Marzi)", difficulty: 1.6 },
+    { id: 8, name: "Semester 8", teacher: "Aneeka Shayan Andar_Ki_Baat:(Kuch ni bola ga)", difficulty: 1.7 },
 ];
 
 export const TEACHER_ATTACKS = [
